@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" fill="none">
+  <defs>
+    <path id="spark" fill="currentColor" d="M0-12Q1-1 10 0Q1 1 0 12Q-1 1-10 0Q-1-1 0-12Z"/>
+    <g id="corn" stroke="#43222a" stroke-width="2.4" stroke-linecap="round">
+      <path d="M-9-6C-9-17 7-17 8-7C20-10 20 7 11 8C8 16-2 14-4 9C-15 18-21-5-9-6Z" fill="#fff5cf"/>
+      <path d="M-6 3Q-7-3-1-2Q1 0 5-2Q8 3 2 6" fill="#ffc359" stroke="#ffba46"/>
+    </g>
+    <clipPath id="bucket"><path d="M-67 0H67L48 109H-48Z"/></clipPath>
+  </defs>
+
+  <circle cx="201" cy="127" r="118" fill="#74333d"/>
+  <circle cx="201" cy="127" r="105" stroke="#9e4b46" stroke-dasharray="2 7" stroke-width="2"/>
+  <g transform="translate(220 128) rotate(-21)">
+    <path d="M-60-45H52V-31C38-31 38-9 52-9V54H-60Z" fill="#f3b54a" stroke="#42222c" stroke-width="3"/>
+    <path d="M-54-29H47M27-43V49" stroke="#ae4c34" stroke-dasharray="4 3" stroke-width="2"/>
+  </g>
+  <g transform="translate(148 87) rotate(-10)">
+    <path d="M-62 7Q-77-21-54-25Q-52-43-35-36Q-33-52-12-47Q-1-63 13-46Q34-51 41-32Q60-39 60-13Q73-11 60 8Z" fill="#ffe1a0" stroke="#43222a" stroke-width="3"/>
+    <use href="#corn" transform="translate(-41 -28) rotate(25)"/>
+    <use href="#corn" transform="translate(-11 -45) rotate(-10)"/>
+    <use href="#corn" transform="translate(18 -39) rotate(-20)"/>
+    <use href="#corn" transform="translate(45 -25) rotate(20)"/>
+    <use href="#corn" transform="translate(-21 -25) rotate(-30)"/>
+    <use href="#corn" transform="translate(7 -20) rotate(35)"/>
+    <use href="#corn" transform="translate(-57 -10) rotate(-20)"/>
+    <use href="#corn" transform="translate(-33 -4) rotate(12)"/>
+    <use href="#corn" transform="translate(-4 -6) rotate(-60)"/>
+    <use href="#corn" transform="translate(28 -10) rotate(-35)"/>
+    <use href="#corn" transform="translate(55 -3) rotate(25)"/>
+    <g clip-path="url(#bucket)">
+      <path d="M-67 0H67L48 109H-48Z" fill="#fff5d8"/>
+      <path d="M-60 0L-43 110M-30 0L-22 110M0 0V110M30 0L22 110M60 0L43 110" stroke="#f55c3b" stroke-width="16"/>
+    </g>
+    <path d="M-67 0H67L48 109H-48Z" stroke="#43222a" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="-71" y="-3" width="142" height="12" rx="5" fill="#ff7747" stroke="#43222a" stroke-width="3"/>
+    <circle cy="55" r="31" fill="#ffca65" stroke="#43222a" stroke-width="3"/>
+    <path d="M0 34L6 47L20 49L10 59L12 73L0 66L-12 73L-10 59L-20 49L-6 47Z" fill="#592838"/>
+  </g>
+  <g transform="translate(255 148) rotate(16)" stroke="#42222c" stroke-width="3">
+    <path d="M-67-36H67V-11A11 11 0 0 0 67 11V36H-67V11A11 11 0 0 0-67-11Z" fill="#ffb542"/>
+    <path d="M-48-25H20V25H-48Z" stroke-width="2" rx="2"/>
+    <path d="M32-34V34" stroke-dasharray="4 4" stroke-width="2.2"/>
+    <path d="M43-19V19M49-19V19M54-19V19" stroke-width="2"/>
+    <path d="M-25-14L-2 0L-25 14Z" fill="#42222c" stroke-linejoin="round"/>
+  </g>
+  <g color="#ffca66">
+    <use href="#spark" transform="translate(44 109) scale(1.3)"/>
+    <use href="#spark" transform="translate(231 34) scale(1.1)"/>
+    <use href="#spark" transform="translate(315 87) scale(.8)"/>
+    <use href="#spark" transform="translate(64 45) scale(.7)"/>
+    <use href="#spark" transform="translate(71 174) scale(.65)"/>
+  </g>
+  <use href="#corn" transform="translate(279 54) rotate(32) scale(.77)"/>
+  <use href="#corn" transform="translate(41 158) rotate(-18) scale(.72)"/>
+  <path d="M59 85l-14-6m19-3l-7-10M292 103l15-3m-20-4l6-12" stroke="#ff8758" stroke-linecap="round" stroke-width="3"/>
+</svg>
